@@ -217,10 +217,10 @@ class TestSprint4A11yAndHeadlessChromium(unittest.TestCase):
 
     def test_headless_chromium_e2e_htmx_styles_and_zero_cdn_requests(self):
         chromium = (
-            shutil.which("chromium")
-            or shutil.which("chromium-browser")
-            or shutil.which("google-chrome")
+            shutil.which("google-chrome")
             or shutil.which("google-chrome-stable")
+            or shutil.which("chromium")
+            or shutil.which("chromium-browser")
         )
         self.assertIsNotNone(chromium, "Headless Chromium binary not found in PATH")
 
@@ -232,6 +232,8 @@ class TestSprint4A11yAndHeadlessChromium(unittest.TestCase):
         server_thread.start()
 
         user_data_dir = tempfile.mkdtemp(prefix="jinnytty-chrome-")
+        stderr_log = Path(user_data_dir) / "chrome-stderr.log"
+        stderr_fh = stderr_log.open("wb")
         chrome_proc = subprocess.Popen(
             [
                 chromium,
@@ -239,12 +241,16 @@ class TestSprint4A11yAndHeadlessChromium(unittest.TestCase):
                 "--no-sandbox",
                 "--disable-gpu",
                 "--disable-dev-shm-usage",
+                "--no-first-run",
+                "--no-default-browser-check",
+                "--remote-debugging-address=127.0.0.1",
                 f"--remote-debugging-port={cdp_port}",
+                "--remote-allow-origins=*",
                 f"--user-data-dir={user_data_dir}",
                 "about:blank",
             ],
             stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
+            stderr=stderr_fh,
         )
 
         cdp = None
@@ -277,7 +283,10 @@ class TestSprint4A11yAndHeadlessChromium(unittest.TestCase):
                             break
                 except Exception:
                     time.sleep(0.2)
-            self.assertIsNotNone(ws_url, "Failed to connect to Headless Chromium CDP")
+            if ws_url is None:
+                stderr_fh.flush()
+                err_tail = stderr_log.read_text(encoding="utf-8", errors="replace")[-1200:]
+                self.fail(f"Failed to connect to Headless Chromium CDP ({chromium}): {err_tail}")
 
             cdp = MinimalCDPClient(ws_url)
             cdp.send("Page.enable")
@@ -340,6 +349,7 @@ class TestSprint4A11yAndHeadlessChromium(unittest.TestCase):
                 chrome_proc.kill()
             httpd.shutdown()
             httpd.server_close()
+            stderr_fh.close()
             shutil.rmtree(user_data_dir, ignore_errors=True)
 
 
