@@ -10,11 +10,16 @@ Frontend portfolio for South Korean IRL travel & variety creator **Jinnytty** (`
 - [SDD](docs/developer/02-SDD.md) — Hypermedia HTMX + Tailwind CSS + CSS3 architecture
 - [Agile Sprint Run](docs/developer/03-AGILE-SPRINT-RUN.md) — Sprint backlog, acceptance criteria, and TDD execution log
 
-## Local Preview & Tests
+## Local Build, Tests & GitHub Pages Publish
+
+All builds and tests run locally (no GitHub Actions CI workflows):
 
 ```bash
-# Run the full TDD verification suite
-python3 -m unittest discover -s tests -v
+# Build Tailwind CSS locally, run all TDD + Headless Chromium E2E tests, and stage dist/
+./scripts/build.sh
+
+# Build, test, and force-push dist/ directly to the gh-pages branch
+./scripts/build.sh --publish
 
 # Preview locally over HTTP (required for HTMX partial fetches)
 python3 -m http.server 8080
