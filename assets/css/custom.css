@@ -1,0 +1,238 @@
+/* Jinnytty Portfolio — Pure CSS3 Design System Layer
+ * Complements compiled local Tailwind CSS (assets/css/tailwind.css)
+ * Zero external CDN imports; offline-first typography and motion tokens.
+ */
+
+:root {
+  color-scheme: dark;
+  --bg-void: #070b16;
+  --bg-surface: rgba(15, 23, 42, 0.78);
+  --bg-surface-strong: rgba(15, 23, 42, 0.92);
+  --accent-ice: #38bdf8;
+  --accent-aurora: #a78bfa;
+  --accent-coral: #fb7185;
+  --accent-emerald: #34d399;
+  --text-primary: #f1f5f9;
+  --text-muted: #94a3b8;
+  --border-glass: rgba(148, 163, 184, 0.2);
+  --shadow-glow: 0 20px 50px -24px rgba(56, 189, 248, 0.35);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg-void);
+  background-image:
+    radial-gradient(circle at 15% 12%, rgba(56, 189, 248, 0.16), transparent 40%),
+    radial-gradient(circle at 86% 18%, rgba(167, 139, 250, 0.16), transparent 42%),
+    radial-gradient(circle at 52% 92%, rgba(251, 113, 133, 0.12), transparent 44%);
+  background-attachment: fixed;
+}
+
+/* CSS3 Glassmorphism Surface */
+.glass-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: var(--shadow-glow);
+}
+
+.glass-card {
+  background: rgba(15, 23, 42, 0.68);
+  border: 1px solid var(--border-glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(56, 189, 248, 0.45);
+  box-shadow: 0 18px 36px -22px rgba(56, 189, 248, 0.45);
+}
+
+/* Animated Arctic Aurora Ring & Gradient Text */
+.aurora-text {
+  background: linear-gradient(120deg, var(--accent-ice) 0%, var(--accent-aurora) 52%, var(--accent-coral) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.aurora-avatar {
+  position: relative;
+  background: conic-gradient(
+    from 0deg,
+    var(--accent-ice),
+    var(--accent-aurora),
+    var(--accent-coral),
+    var(--accent-ice)
+  );
+  animation: aurora-drift 12s linear infinite;
+}
+
+.live-pulse {
+  position: relative;
+}
+
+.live-pulse::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 9999px;
+  border: 2px solid var(--accent-coral);
+  animation: pulse-ring 2.2s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+}
+
+/* HTMX Swap & Loading Indicator Transitions */
+.htmx-indicator {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+
+.htmx-request .htmx-indicator,
+.htmx-request.htmx-indicator {
+  opacity: 1;
+}
+
+.htmx-settling .stage-fragment,
+.stage-fragment {
+  animation: fade-slide-up 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Active Pill Styling via Pure CSS3 Focus/Checked/Class */
+.nav-tab {
+  border: 1px solid var(--border-glass);
+  background: rgba(15, 23, 42, 0.65);
+  color: var(--text-muted);
+  transition: color 180ms ease, border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.nav-tab:hover,
+.nav-tab:focus-visible {
+  color: var(--text-primary);
+  border-color: rgba(56, 189, 248, 0.65);
+  background: rgba(56, 189, 248, 0.14);
+  outline: none;
+}
+
+.nav-tab:focus-visible {
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.35);
+}
+
+/* Pure CSS3 Timeline Spine */
+.timeline-spine {
+  position: relative;
+}
+
+.timeline-spine::before {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background: linear-gradient(180deg, var(--accent-ice), var(--accent-aurora), var(--accent-coral));
+  opacity: 0.55;
+}
+
+/* Pure CSS3 Disclosure Styling */
+details.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+details.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+details.faq-item[open] .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-chevron {
+  transition: transform 200ms ease;
+}
+
+/* CSS3 Keyframes */
+@keyframes aurora-drift {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+  50% {
+    filter: hue-rotate(18deg);
+  }
+  100% {
+    filter: hue-rotate(0deg);
+  }
+}
+
+@keyframes fade-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.85;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+/* Accessibility: Respect OS Reduced Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Clean Print Media Query (Press Kit / Portfolio Handout) */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .glass-panel,
+  .glass-card {
+    background: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
