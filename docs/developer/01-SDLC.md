@@ -71,6 +71,7 @@ A sprint increment is complete only when all of the following gates pass:
 | **HTMX Hypermedia Contract** | Automated HTML parser check | Every `hx-get` target resolves to an existing `partials/*.html` file; every `hx-target` ID exists in `index.html` |
 | **CSS3 Layer Verification** | Static CSS inspection test | Custom properties (`:root`), `@keyframes`, `@media (prefers-reduced-motion)`, and responsive rules verified in `assets/css/custom.css` |
 | **HTTP Integration Smoke** | Local `http.server` test in `tests/` | `GET /`, `GET /vendor/htmx/htmx.min.js`, `GET /assets/css/tailwind.css`, `GET /assets/css/custom.css`, and all `GET /partials/*.html` return HTTP 200 |
+| **Headless Chromium E2E** | Headless Chromium (`--headless=new` + CDP) in `tests/` | Real browser loads local Tailwind/CSS3/HTMX, executes live `hx-get` tab & filter clicks, verifies computed styles, 0 JS exceptions, and 0 external CDN network requests |
 | **Documentation Sync** | Review of `docs/developer/03-AGILE-SPRINT-RUN.md` | Completed stories, commit SHAs, and test counts recorded |
 
 ---

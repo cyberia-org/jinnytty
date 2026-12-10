@@ -27,7 +27,7 @@
   - `US-0.1`: Initialize git repo with `Dr. Abyss <dr.abyss@outlook.com>`, `.gitignore`, and project `README.md`.
   - `US-0.2`: Author `docs/developer/01-SDLC.md`, `02-SDD.md`, `03-AGILE-SPRINT-RUN.md`, and `docs/developer/README.md`.
   - `US-0.3`: Create private `cyberia-org/jinnytty` via `gh` and push Sprint 0 commit.
-- **Status:** In Progress
+- **Status:** Done (`5b4bdd7`)
 
 ### Sprint 1 — Direct Vendor Packages (Tailwind CSS + HTMX) & CSS3 Design Layer
 - **Goal:** Obtain official direct packages for `htmx.org` and `tailwindcss` (no active CDN loads), record cold-standby backup CDN URLs, author Tailwind config and CSS3 design layer, and build `assets/css/tailwind.css`.
@@ -62,11 +62,11 @@
   - `US-3.3`: Community ecosystem & brand Press Kit (`partials/community.html`, `partials/press-kit.html`).
 - **Status:** Pending
 
-### Sprint 4 — Accessibility, Live HTTP Integration Verification & Release Closure
-- **Goal:** Verify WCAG 2.1 AA structural accessibility, external link security (`rel="noopener noreferrer"`), and serve the site over a live local HTTP test server to confirm HTTP 200 delivery of all assets and HTMX partials.
-- **TDD Suite:** `tests/test_sprint4_a11y_http.py`
-  - **RED:** Assert skip-link, semantic landmarks, `rel="noopener noreferrer"` on every `target="_blank"`, compiled Tailwind CSS contains all utility classes used in HTML, and live local HTTP server serves `/`, CSS, vendored HTMX, and every `partials/*.html` with HTTP 200 and proper MIME types.
-  - **GREEN:** Fix any accessibility/utility/header gaps, rebuild `assets/css/tailwind.css`, pass full TDD suite, and update this Sprint Run ledger.
+### Sprint 4 — Accessibility, Headless Chromium E2E Verification & Release Closure
+- **Goal:** Verify WCAG 2.1 AA structural accessibility, external link security (`rel="noopener noreferrer"`), local HTTP 200 delivery of all assets/partials, and real **Headless Chromium** (`chromium --headless=new`) execution of HTMX swaps, Tailwind + CSS3 computed styles, zero console errors, and zero external CDN requests.
+- **TDD Suite:** `tests/test_sprint4_a11y_chromium.py`
+  - **RED:** Assert skip-link, semantic landmarks, `rel="noopener noreferrer"` on every `target="_blank"`, live local HTTP server 200 responses, and Headless Chromium runtime verification (DOM rendering, computed Tailwind + CSS3 styles, live HTMX clicks swapping `#portfolio-stage` and `#video-grid-stage`, zero runtime errors, zero external CDN requests).
+  - **GREEN:** Resolve any browser, style, or accessibility issues, rebuild `assets/css/tailwind.css`, pass the full TDD + Headless Chromium suite, and close this Sprint Run ledger.
 - **Status:** Pending
 
 ---
@@ -75,8 +75,8 @@
 
 | Sprint | TDD Phase Verified | Tests Passing | Logical Commit(s) | Status |
 |---|---|---:|---|---|
-| **Sprint 0** | Governance & Docs | — | *(pending commit)* | In Progress |
+| **Sprint 0** | Governance & Docs | — | `5b4bdd7` | Done |
 | **Sprint 1** | Red → Green → Refactor | TBD | TBD | Pending |
 | **Sprint 2** | Red → Green → Refactor | TBD | TBD | Pending |
 | **Sprint 3** | Red → Green → Refactor | TBD | TBD | Pending |
-| **Sprint 4** | Red → Green → Refactor | TBD | TBD | Pending |
+| **Sprint 4** | Red → Green → Refactor + Headless Chromium | TBD | TBD | Pending |
