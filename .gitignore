@@ -1,0 +1,13 @@
+# Local build tooling binaries (downloaded directly, not committed)
+.tools/
+tailwindcss
+
+# Python test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
