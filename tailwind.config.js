@@ -4,11 +4,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        void: "#070b16",
-        arctic: "#0f172a",
-        ice: "#38bdf8",
-        aurora: "#a78bfa",
-        coral: "#fb7185",
+        void: "#140609",
+        crimson: "#240a10",
+        ruby: "#f43f5e",
+        scarlet: "#ef4444",
+        rose: "#fb7185",
+        ember: "#f97316",
       },
       fontFamily: {
         display: ["system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "sans-serif"],

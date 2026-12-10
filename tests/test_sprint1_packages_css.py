@@ -68,8 +68,9 @@ class TestSprint1PackagesAndCss(unittest.TestCase):
         text = custom_css.read_text(encoding="utf-8")
         for token in (
             ":root",
-            "--bg-void",
-            "--accent-ice",
+            "--bg-void: #140609",
+            "--accent-crimson",
+            "--accent-rose",
             "@keyframes",
             "backdrop-filter",
             ".htmx-indicator",

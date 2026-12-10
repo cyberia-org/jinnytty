@@ -106,16 +106,17 @@ The portfolio showcases **Jinnytty (Yoo Yoon-jin / 유윤진 / 企鵝妹)** as a
 ## 4. Visual & CSS3 Design System
 
 ### 4.1 Color Palette & Tokens (`assets/css/custom.css`)
-- **Theme:** Midnight Arctic / Penguin-Aurora dark aesthetic paired with icy cyan and coral highlights reflecting Jinnytty's iconic penguin community identity and globe-trotting IRL energy.
+- **Theme:** Crimson / Ruby Obsidian dark reddish aesthetic combining deep velvet crimson backgrounds with ruby, scarlet, rose, and warm ember accents.
 - **CSS3 Custom Properties (`:root`):**
-  - `--bg-void: #070b16`
-  - `--bg-surface: rgba(15, 23, 42, 0.78)`
-  - `--accent-ice: #38bdf8`
-  - `--accent-aurora: #a78bfa`
-  - `--accent-coral: #fb7185`
-  - `--text-primary: #f1f5f9`
-  - `--text-muted: #94a3b8`
-  - `--border-glass: rgba(148, 163, 184, 0.18)`
+  - `--bg-void: #140609`
+  - `--bg-surface: rgba(38, 10, 17, 0.8)`
+  - `--accent-crimson: #ef4444`
+  - `--accent-ruby: #f43f5e`
+  - `--accent-rose: #fb7185`
+  - `--accent-ember: #f97316`
+  - `--text-primary: #fff1f2`
+  - `--text-muted: #d8b4bc`
+  - `--border-glass: rgba(244, 63, 94, 0.24)`
 
 ### 4.2 Tailwind CSS + CSS3 Division of Responsibilities
 - **Tailwind CSS (`assets/css/tailwind.css`):** Responsive layout grids, flexbox alignment, spacing scale, typography sizing, border radii, focus rings, and state utilities compiled directly from `src/css/input.css` scanning `index.html` and `partials/**/*.html`.

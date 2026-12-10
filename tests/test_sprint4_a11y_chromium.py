@@ -300,9 +300,25 @@ class TestSprint4A11yAndHeadlessChromium(unittest.TestCase):
             htmx_ver = cdp.eval_js("window.htmx.version")
             self.assertEqual(htmx_ver, "2.0.11")
 
-            # 4. Verify compiled local Tailwind CSS + CSS3 custom styles rendered in Chromium
+            # 4. Verify compiled local Tailwind CSS + CSS3 reddish palette rendered in Chromium
             bg_color = cdp.eval_js("getComputedStyle(document.body).backgroundColor")
-            self.assertEqual(bg_color, "rgb(7, 11, 22)")
+            self.assertEqual(bg_color, "rgb(20, 6, 9)")
+            cta_bg = cdp.eval_js(
+                "getComputedStyle(document.querySelector('header a[href=\"https://youtube.com/@jinnytty\"]')).backgroundColor"
+            )
+            if cta_bg.startswith("oklch("):
+                parts = [float(x) for x in cta_bg[6:-1].replace("/", " ").split()[:3]]
+                _l, chroma, hue = parts
+                self.assertGreater(chroma, 0.15, f"Expected saturated reddish CTA, got {cta_bg}")
+                self.assertTrue(
+                    hue <= 35.0 or hue >= 340.0,
+                    f"Expected crimson/rose hue in CTA, got {cta_bg}",
+                )
+            else:
+                self.assertRegex(cta_bg, r"^rgb\((\d+),\s*(\d+),\s*(\d+)\)$")
+                r_ch, g_ch, _b = [int(x.strip()) for x in cta_bg[4:-1].split(",")]
+                self.assertGreater(r_ch, 180, f"Expected reddish CTA background, got {cta_bg}")
+                self.assertGreater(r_ch, g_ch * 2, f"Expected red channel dominance in CTA, got {cta_bg}")
             dl_display = cdp.eval_js("getComputedStyle(document.querySelector('header dl')).display")
             self.assertEqual(dl_display, "grid")
 
