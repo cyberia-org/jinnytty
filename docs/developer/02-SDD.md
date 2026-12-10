@@ -133,17 +133,17 @@ The portfolio showcases **Jinnytty (Yoo Yoon-jin / 유윤진 / 企鵝妹)** as a
 
 | Trigger Control | `hx-get` Endpoint | `hx-target` | `hx-swap` | Behavior |
 |---|---|---|---|---|
-| Nav: Overview | `./partials/overview.html` | `#portfolio-stage` | `innerHTML transition:true` | Renders featured stats, highlight reels, and quick links |
-| Nav: Videos Hub | `./partials/videos-hub.html` | `#portfolio-stage` | `innerHTML transition:true` | Renders filter bar + default All Videos grid |
-| Nav: Travel Routes | `./partials/travel-map.html` | `#portfolio-stage` | `innerHTML transition:true` | Renders Waddlethon, Wobblethon, Korea & Japan expedition cards |
-| Nav: Milestones | `./partials/milestones.html` | `#portfolio-stage` | `innerHTML transition:true` | Renders 2017–2026 chronological career timeline |
-| Nav: About | `./partials/about.html` | `#portfolio-stage` | `innerHTML transition:true` | Renders bio, languages, gear/IRL philosophy |
-| Nav: Community | `./partials/community.html` | `#portfolio-stage` | `innerHTML transition:true` | Renders channel ecosystem & social hubs |
-| Nav: Press Kit | `./partials/press-kit.html` | `#portfolio-stage` | `innerHTML transition:true` | Renders brand summary, audience metrics, partnership formats |
-| Filter: All | `./partials/videos-all.html` | `#video-grid-stage` | `innerHTML transition:true` | Displays all curated videos |
-| Filter: Global IRL | `./partials/videos-irl.html` | `#video-grid-stage` | `innerHTML transition:true` | Displays IRL travel episodes |
-| Filter: Waddlethon | `./partials/videos-waddlethon.html` | `#video-grid-stage` | `innerHTML transition:true` | Displays Taiwan Waddlethon & Europe Wobblethon series |
-| Filter: Music & Variety | `./partials/videos-music.html` | `#video-grid-stage` | `innerHTML transition:true` | Displays piano, singing, and variety highlights |
+| Nav: Overview | `./partials/overview.html` | `#portfolio-stage` | `innerHTML` | Renders featured stats, highlight reels, and quick links |
+| Nav: Videos Hub | `./partials/videos-hub.html` | `#portfolio-stage` | `innerHTML` | Renders filter bar + default All Videos grid |
+| Nav: Travel Routes | `./partials/travel-map.html` | `#portfolio-stage` | `innerHTML` | Renders Waddlethon, Wobblethon, Korea & Japan expedition cards |
+| Nav: Milestones | `./partials/milestones.html` | `#portfolio-stage` | `innerHTML` | Renders 2017–2026 chronological career timeline |
+| Nav: About | `./partials/about.html` | `#portfolio-stage` | `innerHTML` | Renders bio, languages, gear/IRL philosophy |
+| Nav: Community | `./partials/community.html` | `#portfolio-stage` | `innerHTML` | Renders channel ecosystem & social hubs |
+| Nav: Press Kit | `./partials/press-kit.html` | `#portfolio-stage` | `innerHTML` | Renders brand summary, audience metrics, partnership formats |
+| Filter: All | `./partials/videos-all.html` | `#video-grid-stage` | `innerHTML` | Displays all curated videos |
+| Filter: Global IRL | `./partials/videos-irl.html` | `#video-grid-stage` | `innerHTML` | Displays IRL travel episodes |
+| Filter: Waddlethon | `./partials/videos-waddlethon.html` | `#video-grid-stage` | `innerHTML` | Displays Taiwan Waddlethon & Europe Wobblethon series |
+| Filter: Music & Variety | `./partials/videos-music.html` | `#video-grid-stage` | `innerHTML` | Displays piano, singing, and variety highlights |
 
 ---
 
