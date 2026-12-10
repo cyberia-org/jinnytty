@@ -27,7 +27,7 @@
   - `US-0.1`: Initialize git repo with `Dr. Abyss <dr.abyss@outlook.com>`, `.gitignore`, and project `README.md`.
   - `US-0.2`: Author `docs/developer/01-SDLC.md`, `02-SDD.md`, `03-AGILE-SPRINT-RUN.md`, and `docs/developer/README.md`.
   - `US-0.3`: Create private `cyberia-org/jinnytty` via `gh` and push Sprint 0 commit.
-- **Status:** Done (`5b4bdd7`)
+- **Status:** Done (`5375d57`)
 
 ### Sprint 1 — Direct Vendor Packages (Tailwind CSS + HTMX) & CSS3 Design Layer
 - **Goal:** Obtain official direct packages for `htmx.org` and `tailwindcss` (no active CDN loads), record cold-standby backup CDN URLs, author Tailwind config and CSS3 design layer, and build `assets/css/tailwind.css`.
@@ -38,7 +38,7 @@
   - `US-1.1`: Vendor direct `htmx.org` package locally with checksum manifest.
   - `US-1.2`: Configure Tailwind CSS and compile local `assets/css/tailwind.css` via standalone Tailwind CLI.
   - `US-1.3`: Author pure CSS3 design layer (`assets/css/custom.css`) and `vendor/cdn-backups.json`.
-- **Status:** Pending
+- **Status:** Done (`81d35c8`)
 
 ### Sprint 2 — Core Portfolio Shell, Hero & HTMX Primary Navigation
 - **Goal:** Deliver the semantic `index.html` shell featuring `@jinnytty` YouTube hero, primary HTMX navigation, and core partials (`overview.html`, `about.html`, `milestones.html`) styled with Tailwind + CSS3 and zero active CDN links.
@@ -49,7 +49,7 @@
   - `US-2.1`: Semantic portfolio shell & hero banner for `https://youtube.com/@jinnytty`.
   - `US-2.2`: HTMX navigation bar targeting `#portfolio-stage` with CSS3 swap transitions and loading indicator.
   - `US-2.3`: Author `partials/overview.html`, `partials/about.html`, and `partials/milestones.html`.
-- **Status:** Pending
+- **Status:** Done (`e5f9e8a`)
 
 ### Sprint 3 — Interactive Content Hub (Videos Filter, Travel Routes, Community & Press Kit)
 - **Goal:** Deliver HTMX-powered filterable video hub (`videos-hub.html`, `videos-all.html`, `videos-irl.html`, `videos-waddlethon.html`, `videos-music.html`), global travel showcase (`travel-map.html`), community links (`community.html`), and press kit (`press-kit.html`).
@@ -60,14 +60,14 @@
   - `US-3.1`: Filterable YouTube showcase using nested HTMX swaps (`#video-grid-stage`).
   - `US-3.2`: Global IRL expedition & endurance travel cards (`partials/travel-map.html`).
   - `US-3.3`: Community ecosystem & brand Press Kit (`partials/community.html`, `partials/press-kit.html`).
-- **Status:** Pending
+- **Status:** Done (`03af133`)
 
 ### Sprint 4 — Accessibility, Headless Chromium E2E Verification & Release Closure
 - **Goal:** Verify WCAG 2.1 AA structural accessibility, external link security (`rel="noopener noreferrer"`), local HTTP 200 delivery of all assets/partials, and real **Headless Chromium** (`chromium --headless=new`) execution of HTMX swaps, Tailwind + CSS3 computed styles, zero console errors, and zero external CDN requests.
 - **TDD Suite:** `tests/test_sprint4_a11y_chromium.py`
   - **RED:** Assert skip-link, semantic landmarks, `rel="noopener noreferrer"` on every `target="_blank"`, live local HTTP server 200 responses, and Headless Chromium runtime verification (DOM rendering, computed Tailwind + CSS3 styles, live HTMX clicks swapping `#portfolio-stage` and `#video-grid-stage`, zero runtime errors, zero external CDN requests).
   - **GREEN:** Resolve any browser, style, or accessibility issues, rebuild `assets/css/tailwind.css`, pass the full TDD + Headless Chromium suite, and close this Sprint Run ledger.
-- **Status:** Pending
+- **Status:** Done (`7719602`)
 
 ---
 
@@ -75,8 +75,8 @@
 
 | Sprint | TDD Phase Verified | Tests Passing | Logical Commit(s) | Status |
 |---|---|---:|---|---|
-| **Sprint 0** | Governance & Docs | — | `5b4bdd7` | Done |
-| **Sprint 1** | Red → Green → Refactor | TBD | TBD | Pending |
-| **Sprint 2** | Red → Green → Refactor | TBD | TBD | Pending |
-| **Sprint 3** | Red → Green → Refactor | TBD | TBD | Pending |
-| **Sprint 4** | Red → Green → Refactor + Headless Chromium | TBD | TBD | Pending |
+| **Sprint 0** | Governance & Docs | — | `5375d57`, `fe49322` | Done |
+| **Sprint 1** | Red → Green → Refactor | 4 / 4 | `81d35c8` | Done |
+| **Sprint 2** | Red → Green → Refactor | 8 / 8 | `e5f9e8a` | Done |
+| **Sprint 3** | Red → Green → Refactor | 12 / 12 | `03af133` | Done |
+| **Sprint 4** | Red → Green → Refactor + Headless Chromium 158 CDP | 14 / 14 | `7719602` | Done |
