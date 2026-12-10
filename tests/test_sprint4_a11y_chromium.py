@@ -216,7 +216,12 @@ class TestSprint4A11yAndHeadlessChromium(unittest.TestCase):
                     )
 
     def test_headless_chromium_e2e_htmx_styles_and_zero_cdn_requests(self):
-        chromium = shutil.which("chromium") or shutil.which("chromium-browser")
+        chromium = (
+            shutil.which("chromium")
+            or shutil.which("chromium-browser")
+            or shutil.which("google-chrome")
+            or shutil.which("google-chrome-stable")
+        )
         self.assertIsNotNone(chromium, "Headless Chromium binary not found in PATH")
 
         http_port = find_free_port()
