@@ -58,7 +58,7 @@ class TestSprint2ShellAndCorePartials(unittest.TestCase):
         for landmark in ("header", "nav", "main", "footer"):
             self.assertIn(landmark, tag_names, f"Missing semantic landmark <{landmark}>")
 
-        self.assertIn("https://youtube.com/@jinnytty", html)
+        self.assertIn("https://youtube.com/@jinnytty_", html)
 
         stage = [a for _, a in tags if a.get("id") == "portfolio-stage"]
         self.assertEqual(len(stage), 1, "Expected exactly one #portfolio-stage container")

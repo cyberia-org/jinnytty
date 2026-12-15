@@ -1,6 +1,6 @@
-# Jinnytty — Creator Portfolio (`https://youtube.com/@jinnytty`)
+# Jinnytty — Creator Portfolio (`https://youtube.com/@jinnytty_`)
 
-Frontend portfolio for South Korean IRL travel & variety creator **Jinnytty** (`https://youtube.com/@jinnytty`), engineered with **Tailwind CSS**, **HTMX**, and **CSS3** using direct vendored packages (zero active CDN runtime dependencies; verified backup CDN links preserved in `vendor/cdn-backups.json`).
+Frontend portfolio for South Korean IRL travel & variety creator **Jinnytty** (`https://youtube.com/@jinnytty_`), engineered with **Tailwind CSS**, **HTMX**, and **CSS3** using direct vendored packages (zero active CDN runtime dependencies; verified backup CDN links preserved in `vendor/cdn-backups.json`).
 
 **Live Site (GitHub Pages):** https://cyberia-org.github.io/jinnytty/
 

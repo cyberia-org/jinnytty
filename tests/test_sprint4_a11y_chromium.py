@@ -260,6 +260,7 @@ class TestSprint4A11yAndHeadlessChromium(unittest.TestCase):
                 "/index.html",
                 "/assets/css/tailwind.css",
                 "/assets/css/custom.css",
+                "/assets/img/jinnytty-profile.jpg",
                 "/vendor/htmx/htmx.min.js",
                 "/partials/overview.html",
                 "/partials/videos-hub.html",
@@ -304,7 +305,7 @@ class TestSprint4A11yAndHeadlessChromium(unittest.TestCase):
             bg_color = cdp.eval_js("getComputedStyle(document.body).backgroundColor")
             self.assertEqual(bg_color, "rgb(20, 6, 9)")
             cta_bg = cdp.eval_js(
-                "getComputedStyle(document.querySelector('header a[href=\"https://youtube.com/@jinnytty\"]')).backgroundColor"
+                "getComputedStyle(document.querySelector('header a[href=\"https://youtube.com/@jinnytty_\"]')).backgroundColor"
             )
             if cta_bg.startswith("oklch("):
                 parts = [float(x) for x in cta_bg[6:-1].replace("/", " ").split()[:3]]

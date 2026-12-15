@@ -69,6 +69,15 @@ body {
 
 .aurora-avatar {
   position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.aurora-avatar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
   background: conic-gradient(
     from 0deg,
     var(--accent-crimson),
@@ -78,6 +87,7 @@ body {
     var(--accent-crimson)
   );
   animation: aurora-drift 12s linear infinite;
+  z-index: 0;
 }
 
 .live-pulse {

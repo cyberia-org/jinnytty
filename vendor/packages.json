@@ -16,5 +16,17 @@
       "sourceInput": "src/css/input.css",
       "license": "MIT"
     }
+  },
+  "assets": {
+    "jinnytty-profile": {
+      "localPath": "assets/img/jinnytty-profile.jpg",
+      "mime": "image/jpeg",
+      "width": 900,
+      "height": 900,
+      "bytes": 70130,
+      "sha256": "76982ad6913789650a1c395a7f1302a9229e7f64cd1268f78fb9d80686153ae0",
+      "sourceChannel": "https://www.youtube.com/@jinnytty_",
+      "sourceUrl": "https://yt3.googleusercontent.com/3r8d_xPv5_gPDJarr_HgELBfHF_MSpbRJXbcVlKDWFPcjcGruWuxhwB8sAsPqgt433fKd9yaRQ=s900-c-k-c0x00ffffff-no-rj"
+    }
   }
 }

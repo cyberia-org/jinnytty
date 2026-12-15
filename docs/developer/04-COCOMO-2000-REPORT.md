@@ -1,6 +1,6 @@
 # Jinnytty Portfolio — COCOMO II.2000 Post-Architecture & AI Tools Estimation Report
 
-> **Project:** Jinnytty YouTube Creator Portfolio (`https://youtube.com/@jinnytty`)  
+> **Project:** Jinnytty YouTube Creator Portfolio (`https://youtube.com/@jinnytty_`)  
 > **Repository:** [`cyberia-org/jinnytty`](https://github.com/cyberia-org/jinnytty)  
 > **Live Site:** [`https://cyberia-org.github.io/jinnytty/`](https://cyberia-org.github.io/jinnytty/)  
 > **Maintainer:** Dr. Abyss (`dr.abyss@outlook.com`)  

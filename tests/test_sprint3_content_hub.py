@@ -92,7 +92,7 @@ class TestSprint3ContentHub(unittest.TestCase):
             self.assertIn(needle, travel, f"Missing travel showcase term {needle!r}")
 
         community = (ROOT / "partials" / "community.html").read_text(encoding="utf-8")
-        self.assertIn("https://youtube.com/@jinnytty", community)
+        self.assertIn("https://youtube.com/@jinnytty_", community)
         self.assertIn("VOD", community)
 
         press = (ROOT / "partials" / "press-kit.html").read_text(encoding="utf-8")

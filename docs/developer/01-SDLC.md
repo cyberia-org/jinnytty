@@ -1,6 +1,6 @@
 # Software Development Life Cycle (SDLC) — Jinnytty Portfolio
 
-> **Project:** Jinnytty YouTube Creator Portfolio (`https://youtube.com/@jinnytty`)  
+> **Project:** Jinnytty YouTube Creator Portfolio (`https://youtube.com/@jinnytty_`)  
 > **Repository:** `cyberia-org/jinnytty` (Private)  
 > **Maintainer:** Dr. Abyss (`dr.abyss@outlook.com`)  
 > **Frontend Stack:** Tailwind CSS + HTMX + CSS3 (Zero JS frameworks; direct vendored packages)  

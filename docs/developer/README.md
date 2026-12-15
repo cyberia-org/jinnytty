@@ -1,6 +1,6 @@
 # Developer Documentation — Jinnytty Portfolio (`cyberia-org/jinnytty`)
 
-This directory contains the engineering governance, architecture, and agile execution artifacts for the **Jinnytty (`https://youtube.com/@jinnytty`)** frontend portfolio web application built exclusively with **Tailwind CSS**, **HTMX**, and **CSS3** using direct vendored packages and Test-Driven Development (TDD).
+This directory contains the engineering governance, architecture, and agile execution artifacts for the **Jinnytty (`https://youtube.com/@jinnytty_`)** frontend portfolio web application built exclusively with **Tailwind CSS**, **HTMX**, and **CSS3** using direct vendored packages and Test-Driven Development (TDD).
 
 ## Document Index
 

@@ -16,6 +16,12 @@
         "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4",
         "https://unpkg.com/@tailwindcss/browser@4"
       ]
+    },
+    "jinnytty-profile": {
+      "urls": [
+        "https://yt3.googleusercontent.com/3r8d_xPv5_gPDJarr_HgELBfHF_MSpbRJXbcVlKDWFPcjcGruWuxhwB8sAsPqgt433fKd9yaRQ=s900-c-k-c0x00ffffff-no-rj"
+      ],
+      "sha256": "76982ad6913789650a1c395a7f1302a9229e7f64cd1268f78fb9d80686153ae0"
     }
   }
 }
