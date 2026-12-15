@@ -9,6 +9,7 @@ Frontend portfolio for South Korean IRL travel & variety creator **Jinnytty** (`
 - [SDLC](docs/developer/01-SDLC.md) — Iterative Agile + Red-Green-Refactor TDD & packaging policy
 - [SDD](docs/developer/02-SDD.md) — Hypermedia HTMX + Tailwind CSS + CSS3 architecture
 - [Agile Sprint Run](docs/developer/03-AGILE-SPRINT-RUN.md) — Sprint backlog, acceptance criteria, and TDD execution log
+- [COCOMO II.2000 Report](docs/developer/04-COCOMO-2000-REPORT.md) — Post-Architecture COCOMO II.2000 calculation with AI coding tools calibration and hardware/LLM TCO
 
 ## Local Build, Tests & GitHub Pages Publish
 

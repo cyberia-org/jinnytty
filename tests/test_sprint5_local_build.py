@@ -28,6 +28,28 @@ class TestSprint5LocalBuildAndNoCI(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("https://cyberia-org.github.io/jinnytty/", readme)
         self.assertIn("./scripts/build.sh", readme)
+        self.assertIn("04-COCOMO-2000-REPORT.md", readme)
+
+    def test_cocomo_2000_ai_tools_markdown_report_exists(self):
+        report_path = ROOT / "docs" / "developer" / "04-COCOMO-2000-REPORT.md"
+        self.assertTrue(report_path.is_file(), "docs/developer/04-COCOMO-2000-REPORT.md is missing")
+        text = report_path.read_text(encoding="utf-8")
+        for needle in (
+            "COCOMO II.2000",
+            "2.94",
+            "0.91",
+            "3.67",
+            "0.28",
+            "1.740",
+            "5.41",
+            "1.48",
+            "0.70",
+            "AI-Tools",
+            "Device Depreciation",
+        ):
+            self.assertIn(needle, text, f"Missing expected COCOMO II.2000 content: {needle}")
+        dev_readme = (ROOT / "docs" / "developer" / "README.md").read_text(encoding="utf-8")
+        self.assertIn("04-COCOMO-2000-REPORT.md", dev_readme)
 
 
 if __name__ == "__main__":
