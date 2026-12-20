@@ -201,3 +201,17 @@ Using straight-line hardware depreciation $D_{\text{mo}} = P(1 - s)/L$ (`10%` sa
 
 1. B. W. Boehm, C. Abts, A. W. Brown, S. Chulani, B. K. Clark, E. Horowitz, R. Madachy, D. J. Reifer, and B. Steece, *Software Cost Estimation with COCOMO II*, Prentice-Hall, 2000.
 2. Jinnytty Portfolio Engineering Baselines: [01-SDLC.md](./01-SDLC.md), [02-SDD.md](./02-SDD.md), and [03-AGILE-SPRINT-RUN.md](./03-AGILE-SPRINT-RUN.md).
+---
+
+## 8. Refreshed USD & INR Summary (`85 INR/USD`, Web Report Sync)
+
+- **Web Report (`gh-pages`):** https://cyberia-org.github.io/jinnytty/cocomo.html
+- **Measured Code & Configs:** **2,162 SLOC** (`22` files) · **All Tracked Text:** **2,484 SLOC** (`28` files)
+
+| Model (Code & Configs, $K = 2.162$) | $K$ | Effort $E$ (PM) | Hours (@152h) | Schedule $T$ (mo) | Team $P$ | Est. Cost (USD) | Est. Cost (INR) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Basic COCOMO 81 — Organic | 2.162 | 5.39 | 819.7 | 4.74 | 1.14 | **$60,707** | **51,60,111** |
+| Basic COCOMO 81 — Semi-Detached | 2.162 | 7.11 | 1,081.4 | 4.97 | 1.43 | **$80,092** | **68,07,834** |
+| COCOMO II.2000 — Nominal | 2.162 | 6.86 | 1,043.4 | 6.77 | 1.01 | **$77,271** | **65,68,065** |
+| COCOMO II.2000 — Classical Calibrated | 2.162 | 3.01 | 457.3 | 5.12 | 0.59 | **$33,870** | **28,78,933** |
+| COCOMO II.2000 — AI-Tools Calibrated | 2.162 | 1.27 | 192.9 | 3.93 | 0.32 | **$14,285** | **12,14,220** |
