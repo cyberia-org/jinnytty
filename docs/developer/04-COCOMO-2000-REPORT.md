@@ -215,3 +215,36 @@ Using straight-line hardware depreciation $D_{\text{mo}} = P(1 - s)/L$ (`10%` sa
 | COCOMO II.2000 — Nominal | 2.162 | 6.86 | 1,043.4 | 6.77 | 1.01 | **$77,271** | **65,68,065** |
 | COCOMO II.2000 — Classical Calibrated | 2.162 | 3.01 | 457.3 | 5.12 | 0.59 | **$33,870** | **28,78,933** |
 | COCOMO II.2000 — AI-Tools Calibrated | 2.162 | 1.27 | 192.9 | 3.93 | 0.32 | **$14,285** | **12,14,220** |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **10** attributed AI session(s) and enriched via `gh` for `cyberia-org/jinnytty`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/jinnytty`](https://github.com/cyberia-org/jinnytty) (Public, `227 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **10** |
+| **Deduplicated Brain Data** | **2.87 MB** (`2,938.2 KB`) |
+| **Raw Brain On-Disk Footprint** | 5.37 MB (`5,494.2 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **160,005** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `1.36 KB/SLOC` (`74.0 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `12.94x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$14,291** (`12,14,761 INR`, `1.27 PM`) |
+| **Brain-Weighted Pro LLM Allocation (3.37% share)** | **$12** (`1,012 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 1,197.8 KB | 1.17 MB | 40.8% |
+| Steps, Tasks & Messages | 410.9 KB | 0.40 MB | 14.0% |
+| Scratch Scripts (`scratch/`) | 780.0 KB | 0.76 MB | 26.5% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 549.6 KB | 0.54 MB | 18.7% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
